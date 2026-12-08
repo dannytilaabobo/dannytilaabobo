@@ -12,7 +12,7 @@ About 10 years in banking and payments operations. I turn manual, error-prone pr
 - **SOP knowledge hub:** no-code SharePoint and Teams hub, in design.
 - **Pharmacy business systems:** POS, inventory, payroll/timekeeping and Google Sheets/Drive integrations for pharmacy businesses.
 - **[My Expense Tracker PH](https://myexpensetrackerph.netlify.app/):** free expense-tracking web app.
-- **PHARMA ONE:** pharmacy board-exam reviewer, in development.
+- **PHARMA ONE:** study app for pharmacy students preparing for the Philippine Pharmacists Licensure Exam (React, TypeScript), in development.
 
 **Stack:** Python (pandas), SQL, Tesseract OCR, Power BI, Advanced Excel, Alteryx, UiPath, vanilla JavaScript, Firebase
 
