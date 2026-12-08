@@ -5,7 +5,7 @@ Portfolio: https://dannyabobo.dev
 
 About 10 years in banking and payments operations. I turn manual, error-prone processes into practical systems using Python, data and automation.
 
-**Current role:** Payment Lifecycle Operations – Team Leader (Grade 502), JPMorgan Chase & Co.
+**Current role:** Payment Lifecycle Operations – Team Leader, JPMorgan Chase & Co.
 
 **Selected work**
 - **Document extraction:** Python and Tesseract OCR workflow that cut processing of a 70–100 page report from about 4 hours to under 20 minutes. No bank code or data is published.
