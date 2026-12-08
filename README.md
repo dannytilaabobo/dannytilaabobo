@@ -1,5 +1,5 @@
 # Danny Abobo
-**Payments Operations & Systems Builder** | Metro Manila, Philippines | [LinkedIn](https://www.linkedin.com/in/danny-abobo-clssyb-4982b4185)
+**Payments Operations & Systems Builder** | Metro Manila, Philippines | [LinkedIn](https://www.linkedin.com/in/dannyabobo)
 
 Portfolio: https://dannyabobo.dev
 
