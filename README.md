@@ -10,7 +10,7 @@ About 10 years in banking and payments operations. I turn manual, error-prone pr
 **Selected work**
 - **Document extraction:** Python and Tesseract OCR workflow that cut processing of a 70–100 page report from about 4 hours to under 20 minutes. No bank code or data is published.
 - **SOP knowledge hub:** no-code SharePoint and Teams hub, in design.
-- **Pharmacy business systems:** POS, inventory, payroll/timekeeping and Google Sheets/Drive integrations for family businesses.
+- **Pharmacy business systems:** POS, inventory, payroll/timekeeping and Google Sheets/Drive integrations for pharmacy businesses.
 - **[My Expense Tracker PH](https://myexpensetrackerph.netlify.app/):** free expense-tracking web app.
 - **PHARMA ONE:** pharmacy board-exam reviewer, in development.
 
